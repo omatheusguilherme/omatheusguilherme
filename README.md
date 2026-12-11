@@ -1,24 +1,19 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=004d40&height=120&section=header" />
+  <img src="banner.svg" width="100%" alt="Matheus Guilherme: menos repetição, mais solução" />
 </p>
 
-<p align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?color=ffffff&size=35&center=true&vCenter=true&width=1000&lines=Matheus+Guilherme,+25;IT+Infrastructure+%26+Cybersecurity;Linux,+Docker,+Networking;Focused+on+System+Stability" />
-  </a>
-</p>
+## Oi, eu sou o Matheus 👋
 
-## 🛠 Technical Expertise
+Sou curioso por tecnologia e gosto de aprender fazendo.
 
-Profissional focado em **Infraestrutura de TI e Cibersegurança (Blue Team)**. Atuo diretamente na operação e suporte de infraestrutura, com foco crítico em estabilidade e segurança de ambientes corporativos.
+- 🔷 **SAP:** é o que vem despertando meu interesse, e quero conhecer cada vez mais.
+- 🤖 **IA no dia a dia:** gosto de usar inteligência artificial para facilitar minha rotina.
+- 🔁 **Tarefas repetitivas:** se faço a mesma coisa várias vezes, procuro um jeito de automatizar.
 
-* **Systems & Servers:** Administração Linux (CLI, gerenciamento de permissões e processos).
-* **Infrastructure & Containers:** Implantação de servidores e ambientes isolados via Docker.
-* **Networking:** Troubleshooting de protocolos (TCP/IP, DNS, HTTP/HTTPS) e infraestrutura.
-* **Automation:** Desenvolvimento de automações em Shell Script e Python.
+## 🚧 Projetos
 
-> **Reality Check:** O mercado de TI é saturado para quem é mediano. Este perfil documenta a execução de tarefas técnicas reais e o domínio de ferramentas fundamentais.
+**Comparador de Cotações** · em desenvolvimento
+Coloca as cotações de vários fornecedores lado a lado e mostra onde vale mais a pena comprar.
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ffffff&height=120&section=footer" />
-</p>
+**[Tradutor Arquimedes](https://github.com/MatheusGuilhermeInfra/Tradutor-Arquimedes)**
+Traduz arquivos de obra do espanhol para o português, sem alterar códigos, preços e quantidades.

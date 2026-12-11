@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <pattern id="grade" width="30" height="30" patternUnits="userSpaceOnUse">
+      <path d="M30 0H0V30" fill="none" stroke="#143D31" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="300" rx="16" fill="#071A15"/>
+  <rect width="1200" height="300" rx="16" fill="url(#grade)"/>
+  <text x="70" y="125" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#FFFFFF">Matheus Guilherme</text>
+  <text x="72" y="180" font-family="Consolas, monospace" font-size="30" fill="#3DF5B0">menos repetição, mais solução_</text>
+  <text x="72" y="228" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#A9C2BB">SAP · Inteligência Artificial · Automação</text>
+  <g fill="none" stroke="#3DF5B0" stroke-width="4">
+    <path d="M880 190L955 100L1040 175L1120 85"/>
+    <g fill="#071A15">
+      <circle cx="880" cy="190" r="18"/>
+      <circle cx="955" cy="100" r="18"/>
+      <circle cx="1040" cy="175" r="18"/>
+    </g>
+    <circle cx="1120" cy="85" r="22" fill="#3DF5B0"/>
+  </g>
+</svg>
