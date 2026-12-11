@@ -12,8 +12,8 @@ Sou curioso por tecnologia e gosto de aprender fazendo.
 
 ## 🚧 Projetos
 
-**Comparador de Cotações** · em desenvolvimento
+**Comparador de Cotações** · em desenvolvimento<br>
 Coloca as cotações de vários fornecedores lado a lado e mostra onde vale mais a pena comprar.
 
-**[Tradutor Arquimedes](https://github.com/MatheusGuilhermeInfra/Tradutor-Arquimedes)**
+**[Tradutor Arquimedes](https://github.com/MatheusGuilhermeInfra/Tradutor-Arquimedes)**<br>
 Traduz arquivos de obra do espanhol para o português, sem alterar códigos, preços e quantidades.
